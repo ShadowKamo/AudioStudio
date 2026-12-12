@@ -1,0 +1,32 @@
+{
+  "schema": "tlr.audio-language.v1",
+  "status": "hypotheses",
+  "terms": [
+    {
+      "phrase": "hollow sheet-metal clack",
+      "target": "light metal enclosure resonance",
+      "evidence": "owner interpretation of prior toolbox generation",
+      "verified": false
+    },
+    {
+      "phrase": "dry timber groan",
+      "target": "aged timber creak",
+      "verified": false
+    },
+    {
+      "phrase": "loose metal runners",
+      "target": "irregular sliding rattle",
+      "verified": false
+    },
+    {
+      "phrase": "close-miked dry foley",
+      "target": "minimal apparent room coloration",
+      "verified": false
+    }
+  ],
+  "rules": {
+    "change_one_variable": true,
+    "reuse_seeds": true,
+    "human_approval_required": true
+  }
+}

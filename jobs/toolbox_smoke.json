@@ -1,0 +1,15 @@
+{
+  "family": "toolbox_drawer",
+  "candidates": [
+    {
+      "prompt": "TrackType: SFX, A small steel toolbox drawer sliding on loose metal runners, ending with a hollow sheet-metal clack. Dry close-up foley.",
+      "duration": 2,
+      "seed": 1101
+    },
+    {
+      "prompt": "TrackType: SFX, Thin steel drawer sliding along short worn metal tracks, a brief irregular scrape and one hollow metallic contact. Close-miked foley.",
+      "duration": 2,
+      "seed": 1101
+    }
+  ]
+}
